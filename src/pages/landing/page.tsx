@@ -341,7 +341,7 @@ export default function LandingPage() {
               {/* Screenshot */}
               <div className="relative rounded-xl border border-gray-700 bg-gray-800/30 p-2 shadow-2xl backdrop-blur-sm">
                 <img
-                  src="/project_line.png"
+                  src={`${import.meta.env.BASE_URL}project_line.png`}
                   alt="Serial PM Dashboard"
                   className="rounded-lg shadow-lg"
                 />

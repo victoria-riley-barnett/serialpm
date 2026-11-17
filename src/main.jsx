@@ -43,7 +43,7 @@ function Main() {
 
 root.render(
   <React.StrictMode>
-    <Router>
+    <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <Main />
     </Router>
   </React.StrictMode>

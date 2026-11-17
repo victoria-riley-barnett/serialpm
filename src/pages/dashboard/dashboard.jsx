@@ -236,7 +236,7 @@ export default function Dashboard() {
           </h2>
           <div className="space-y-1">
             <a
-              href="/profile"
+              href={`${import.meta.env.BASE_URL}profile`}
               className="flex items-center rounded-lg bg-blue-600 px-4 py-2 text-white"
             >
               Profile
