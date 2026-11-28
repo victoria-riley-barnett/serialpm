@@ -1,16 +1,6 @@
 # SerialPM
 
-Front end of a project management app: organisations, projects, tasks, team management
-and real-time chat. Built as a university capstone project at San Francisco State
-University, led by **Victoria Barnett**.
-
-**This is a front-end showcase.** The backend and database were removed for
-publication, so screens that load data (dashboard, project, team, profile) have
-nothing to talk to and show empty states. The screenshots below were captured against
-the original backend with invented demo data.
-
-![Project timeline](./public/project_line.png)
-![Dashboard](./public/product_dashboard.png)
+A visual project management app with organizations, tasks, team management, and real-time chat. Built as a capstone project at San Francisco State University.
 
 | | |
 |---|---|
@@ -19,8 +9,11 @@ the original backend with invented demo data.
 
 ## Stack
 
-React 18, Vite, React Router, Tailwind CSS, Framer Motion, Socket.IO client, i18next
-(English and Spanish).
+- React 18, Vite, React Router
+- Tailwind CSS & Framer Motion
+- i18next for Spanish localization
+- mysql
+- AWS EC2 m1.medium
 
 ## Run
 
